@@ -1,0 +1,19 @@
+# Workflows
+# Should have the name
+
+name: hello
+# when it runs when to run i.e on
+on:
+  workflow_dispatch: 
+#Jobs tells what the worflow should do, it could be one or more it is object need induntation 
+jobs:
+#first job
+  say-hello:
+  #create a ephermal contaner to run the contaner
+    runs-on: ubuntu-latest
+   # the ephermal contaner will have steps to execute then use run > run has commands 
+    
+
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Guys"
