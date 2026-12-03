@@ -1,4 +1,4 @@
-#This is the python flask code
+#This is the python flask code by to verify the working of lintr
 import time
 from flask import Flask, jsonify
 # Example imports for a database or cache
