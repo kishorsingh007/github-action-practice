@@ -1,0 +1,23 @@
+# Goal: Whenever someone changes Python code,
+# the linter checks formatting, indentation, and code quality.
+
+name: Auto Linter
+
+on:
+  push:
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+
+    # Automatically clone/checkout the current repository
+    steps:
+      - name: Checkout/clone the code
+        uses: actions/checkout@v7
+      
+         
+    
+    
+
+
