@@ -18,6 +18,10 @@ jobs:
 
       - name: Install Linter
         run: pip install ruff
+        
+       #this will run the lintr
+      - name: Check the file for linting
+        run: ruff check .
       
          
     
